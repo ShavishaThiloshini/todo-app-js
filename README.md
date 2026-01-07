@@ -1,6 +1,7 @@
 # To-Do App (JavaScript)
 
-Live Demo: https://izuzu-to-do-app.netlify.app  
+Live Demo: https://shavishathiloshini.github.io/todo-app-js/
+
 Source Code: https://github.com/ShavishaThiloshini/todo-app-js  
 
 ---
